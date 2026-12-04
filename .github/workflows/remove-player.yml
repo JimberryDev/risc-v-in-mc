@@ -1,0 +1,54 @@
+
+name: Remove Singleplayer Data
+
+on:
+  push:
+    paths:
+      - "level.dat"
+
+permissions:
+  contents: write
+
+jobs:
+  remove-player:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install nbtlib==2.0.4
+
+      - name: Remove player data
+        run: |
+          python - <<'PY'
+          import nbtlib
+
+          level = nbtlib.load("level.dat")
+
+          if "Player" in level["Data"]:
+              del level["Data"]["Player"]
+              level.save()
+              print("Removed singleplayer player data.")
+          else:
+              print("No singleplayer player data found.")
+          PY
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- level.dat; then
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add level.dat
+          git commit -m "Remove singleplayer player data"
+          git push
