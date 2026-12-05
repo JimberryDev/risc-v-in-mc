@@ -1133,5 +1133,65 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/magenta_concrete_slab": {
+    "criteria": {
+      "has_magenta_concrete": "2026-12-05 02:01:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_slab_from_magenta_concrete_stonecutting": {
+    "criteria": {
+      "has_magenta_concrete": "2026-12-05 02:01:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_stairs": {
+    "criteria": {
+      "has_magenta_concrete": "2026-12-05 02:01:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_stairs_from_magenta_concrete_stonecutting": {
+    "criteria": {
+      "has_magenta_concrete": "2026-12-05 02:01:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_slab": {
+    "criteria": {
+      "has_yellow_concrete": "2026-12-05 02:04:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_slab_from_yellow_concrete_stonecutting": {
+    "criteria": {
+      "has_yellow_concrete": "2026-12-05 02:04:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_stairs": {
+    "criteria": {
+      "has_yellow_concrete": "2026-12-05 02:04:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_stairs_from_yellow_concrete_stonecutting": {
+    "criteria": {
+      "has_yellow_concrete": "2026-12-05 02:04:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/magenta_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-05 02:01:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-05 02:04:57 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }
