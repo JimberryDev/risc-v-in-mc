@@ -1253,5 +1253,59 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/light_blue_concrete_slab": {
+    "criteria": {
+      "has_light_blue_concrete": "2026-12-05 12:02:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_slab_from_light_blue_concrete_stonecutting": {
+    "criteria": {
+      "has_light_blue_concrete": "2026-12-05 12:02:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_stairs": {
+    "criteria": {
+      "has_light_blue_concrete": "2026-12-05 12:02:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_stairs_from_light_blue_concrete_stonecutting": {
+    "criteria": {
+      "has_light_blue_concrete": "2026-12-05 12:02:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_slab": {
+    "criteria": {
+      "has_lime_concrete": "2026-12-05 12:02:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_slab_from_lime_concrete_stonecutting": {
+    "criteria": {
+      "has_lime_concrete": "2026-12-05 12:02:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_stairs": {
+    "criteria": {
+      "has_lime_concrete": "2026-12-05 12:02:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_stairs_from_lime_concrete_stonecutting": {
+    "criteria": {
+      "has_lime_concrete": "2026-12-05 12:02:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-05 12:41:18 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }
