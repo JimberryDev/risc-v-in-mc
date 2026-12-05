@@ -1193,6 +1193,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/gray_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-05 03:44:53 +0100"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/red_concrete_slab": {
     "criteria": {
       "has_red_concrete": "2026-12-05 04:10:21 +0100"
@@ -1217,15 +1223,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/gray_stained_glass_pane": {
-    "criteria": {
-      "has_glass": "2026-12-05 03:44:53 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/red_stained_glass_pane": {
     "criteria": {
       "has_glass": "2026-12-05 04:10:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_slab": {
+    "criteria": {
+      "has_pink_concrete": "2026-12-05 04:39:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_slab_from_pink_concrete_stonecutting": {
+    "criteria": {
+      "has_pink_concrete": "2026-12-05 04:39:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_stairs": {
+    "criteria": {
+      "has_pink_concrete": "2026-12-05 04:39:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_stairs_from_pink_concrete_stonecutting": {
+    "criteria": {
+      "has_pink_concrete": "2026-12-05 04:39:17 +0100"
     },
     "done": true
   },
