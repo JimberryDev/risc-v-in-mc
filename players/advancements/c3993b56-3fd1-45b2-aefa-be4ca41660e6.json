@@ -1313,5 +1313,77 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/orange_wool_slab": {
+    "criteria": {
+      "has_orange_wool": "2026-12-07 17:06:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_wool_stairs": {
+    "criteria": {
+      "has_orange_wool": "2026-12-07 17:06:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_wool_slab": {
+    "criteria": {
+      "has_red_wool": "2026-12-07 17:14:41 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_wool_stairs": {
+    "criteria": {
+      "has_red_wool": "2026-12-07 17:14:41 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lime_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-07 18:59:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_banner": {
+    "criteria": {
+      "has_orange_wool": "2026-12-07 17:06:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_bed": {
+    "criteria": {
+      "has_orange_wool": "2026-12-07 17:06:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_carpet": {
+    "criteria": {
+      "has_orange_wool": "2026-12-07 17:06:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/painting": {
+    "criteria": {
+      "has_wool": "2026-12-07 17:06:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_banner": {
+    "criteria": {
+      "has_red_wool": "2026-12-07 17:14:41 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_bed": {
+    "criteria": {
+      "has_red_wool": "2026-12-07 17:14:41 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_carpet": {
+    "criteria": {
+      "has_red_wool": "2026-12-07 17:14:41 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }
