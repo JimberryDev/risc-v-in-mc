@@ -2,27 +2,43 @@
   "stats": {
     "minecraft:used": {
       "minecraft:dark_oak_sign": 1,
-      "minecraft:lime_stained_glass": 2,
-      "minecraft:red_wool": 68,
-      "minecraft:orange_stained_glass": 311,
-      "minecraft:repeater": 72,
-      "minecraft:lever": 14,
-      "minecraft:light_blue_wool": 7,
+      "minecraft:lime_stained_glass": 12,
+      "minecraft:red_wool": 70,
+      "minecraft:orange_stained_glass": 368,
+      "minecraft:repeater": 88,
+      "minecraft:lever": 24,
+      "minecraft:light_blue_wool": 14,
       "minecraft:observer": 48,
       "minecraft:stone_button": 10,
-      "minecraft:redstone": 272,
-      "minecraft:red_concrete": 133,
+      "minecraft:redstone": 314,
+      "minecraft:red_concrete": 155,
       "minecraft:glow_ink_sac": 1,
       "minecraft:red_stained_glass": 17,
       "minecraft:white_dye": 1,
       "minecraft:comparator": 13,
       "minecraft:redstone_lamp": 37,
-      "minecraft:redstone_torch": 30,
+      "minecraft:redstone_torch": 38,
       "minecraft:target": 3,
-      "minecraft:orange_wool": 51,
-      "minecraft:lime_wool": 86,
+      "minecraft:orange_wool": 63,
+      "minecraft:lime_wool": 108,
       "minecraft:light_blue_stained_glass": 1,
       "minecraft:barrel": 14
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 619206,
+      "minecraft:walk_one_cm": 15054,
+      "minecraft:leave_game": 9,
+      "minecraft:play_time": 619206,
+      "minecraft:jump": 297,
+      "minecraft:time_since_death": 619206,
+      "minecraft:drop": 1,
+      "minecraft:open_barrel": 7,
+      "minecraft:sprint_one_cm": 8594,
+      "minecraft:inspect_dispenser": 1,
+      "minecraft:total_world_time": 636295,
+      "minecraft:fly_one_cm": 5477977,
+      "minecraft:crouch_one_cm": 349,
+      "minecraft:sneak_time": 29822
     },
     "minecraft:dropped": {
       "minecraft:barrel": 1
@@ -30,22 +46,6 @@
     "minecraft:picked_up": {
       "minecraft:stone_button": 3,
       "minecraft:redstone": 637
-    },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 306293,
-      "minecraft:walk_one_cm": 6611,
-      "minecraft:leave_game": 8,
-      "minecraft:play_time": 306293,
-      "minecraft:jump": 44,
-      "minecraft:time_since_death": 306293,
-      "minecraft:drop": 1,
-      "minecraft:open_barrel": 5,
-      "minecraft:sprint_one_cm": 312,
-      "minecraft:inspect_dispenser": 1,
-      "minecraft:total_world_time": 323382,
-      "minecraft:fly_one_cm": 2244024,
-      "minecraft:crouch_one_cm": 349,
-      "minecraft:sneak_time": 22928
     }
   },
   "DataVersion": 5023
